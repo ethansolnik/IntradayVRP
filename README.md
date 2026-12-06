@@ -13,7 +13,7 @@ Every day an SPXW contract expires (Mon/Wed/Fri until May 2022, daily after), se
 Short straddle sold at the bid, mean P&L per lot per day (t-stat):
 
 | Entry | All days | In-sample | Held out | Daily-expiry era (May 2022 on) |
-| --- | ---: | ---: | ---: | ---: | ---: |
+| --- | ---: | ---: | ---: | ---: |
 | 10:00 | -$18 (-0.4) | -$49 (-1.1) | +$55 (0.5) | +$35 (0.5) |
 | 12:00 | +$42 (1.1) | +$12 (0.3) | +$112 (1.1) | +$99 (1.6) |
 | 13:00 | +$47 (1.4) | -$4 (-0.1) | +$166 (1.9) | +$105 (1.9) |
